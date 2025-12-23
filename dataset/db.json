@@ -1,0 +1,167 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Apple MacBook Air M2",
+      "price": 114900,
+      "brand": "Apple",
+      "category": "Laptops",
+      "stock": 8,
+      "rating": 4.8,
+      "image": "macbook-air-m2.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Dell XPS 13",
+      "price": 98900,
+      "brand": "Dell",
+      "category": "Laptops",
+      "stock": 12,
+      "rating": 4.6,
+      "image": "dell-xps-13.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Samsung Galaxy S23 Ultra",
+      "price": 119999,
+      "brand": "Samsung",
+      "category": "Smartphones",
+      "stock": 15,
+      "rating": 4.7,
+      "image": "samsung-galaxy-s23-ultra.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Google Pixel 7 Pro",
+      "price": 89999,
+      "brand": "Google",
+      "category": "Smartphones",
+      "stock": 20,
+      "rating": 4.5,
+      "image": "google-pixel-7-pro.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Logitech MX Master 3S Mouse",
+      "price": 9995,
+      "brand": "Logitech",
+      "category": "Accessories",
+      "stock": 50,
+      "rating": 4.8,
+      "image": "mx-master-3s.jpg"
+    },
+    {
+      "id": "b374",
+      "name": "High Excel Gaming Laptop",
+      "price": 300,
+      "description": "sample"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Smith",
+      "email": "alice.smith@example.com",
+      "age": 28,
+      "is_active": true,
+      "roles": [
+        "admin",
+        "user"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Bob Johnson",
+      "email": "bob.johnson@example.com",
+      "age": 35,
+      "is_active": false,
+      "roles": [
+        "user"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Charlie Davis",
+      "email": "charlie.davis@example.com",
+      "age": 42,
+      "is_active": true,
+      "roles": [
+        "admin"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Diana Evans",
+      "email": "diana.evans@example.com",
+      "age": 29,
+      "is_active": true,
+      "roles": [
+        "user"
+      ]
+    }
+  ],
+  "carts": [
+    {
+      "id": "1",
+      "user_id": 1,
+      "products": [
+        {
+          "product_id": 1,
+          "quantity": 1
+        },
+        {
+          "product_id": 5,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "user_id": 4,
+      "products": [
+        {
+          "product_id": 3,
+          "quantity": 1
+        },
+        {
+          "product_id": 4,
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "user_id": 1,
+      "cart_id": 1,
+      "total_amount": 134890,
+      "status": "shipped",
+      "order_date": "2024-06-15"
+    },
+    {
+      "id": "2",
+      "user_id": 4,
+      "cart_id": 2,
+      "total_amount": 104989,
+      "status": "processing",
+      "order_date": "2024-06-16"
+    },
+    {
+      "id": "3",
+      "user_id": 3,
+      "cart_id": null,
+      "total_amount": 74999,
+      "status": "delivered",
+      "order_date": "2024-06-10"
+    },
+    {
+      "id": "4",
+      "user_id": 2,
+      "cart_id": null,
+      "total_amount": 98900,
+      "status": "cancelled",
+      "order_date": "2024-06-12"
+    }
+  ]
+}

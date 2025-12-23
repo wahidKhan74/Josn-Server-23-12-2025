@@ -1,0 +1,36 @@
+{
+    "users":[
+        {
+            "id": 1,
+            "name": "Alice Smith",
+            "email": "alice.smith@example.com",
+            "age": 28,
+            "is_active": true,
+            "roles": ["admin", "user"]
+        },
+        {
+            "id": 2,
+            "name": "Bob Johnson",
+            "email": "bob.johnson@example.com",
+            "age": 35,
+            "is_active": false,
+            "roles": ["user"]
+        },
+        {
+            "id": 3,
+            "name": "Charlie Davis",
+            "email": "charlie.davis@example.com",
+            "age": 42,
+            "is_active": true,
+            "roles": ["admin"]
+        },
+        {
+            "id": 4,
+            "name": "Diana Evans",
+            "email": "diana.evans@example.com",
+            "age": 29,
+            "is_active": true,
+            "roles": ["user"]
+        }
+    ]
+}

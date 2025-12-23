@@ -1,0 +1,25 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "Alice Johnson",
+            "position": "Software Engineer",
+            "department": "Development",
+            "salary": 85000
+        },
+        {
+            "id": 2,
+            "name": "Bob Smith",
+            "position": "Project Manager",
+            "department": "Management",
+            "salary": 95000
+        },
+        {
+            "id": 3,
+            "name": "Charlie Brown",
+            "position": "Data Analyst",
+            "department": "Analytics",
+            "salary": 70000
+        }
+    ]
+}
